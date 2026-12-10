@@ -94,7 +94,7 @@ own manifest with `--runtime`. Relative model paths are resolved from the manife
 | --- | --- |
 | SAM 3 | [Official gated checkpoint](https://huggingface.co/facebook/sam3) |
 | Qwen3.5-9B | [Official base model](https://huggingface.co/Qwen/Qwen3.5-9B/tree/c202236235762e1c871ad0ccb60c8ee5ba337b9a) |
-| STIER-Qwen | Local wearer-hand selection weights (PEFT LoRA) |
+| STIER-Qwen | [Download v1.0.0](https://github.com/StridingAI/STIER/releases/download/stier-qwen-v1.0.0/STIER-Qwen.zip) (PEFT LoRA) |
 | EfficientTAM-S | [Official model and weights](https://github.com/yformer/EfficientTAM#download-checkpoints) |
 | WiLoR | [Source revision](https://github.com/rolpotamias/WiLoR/commit/fcb911312a38fa8badd30d9656a167485d61b8f9) · [Model downloads](https://github.com/rolpotamias/WiLoR) |
 | HaWoR | [Source revision](https://github.com/ThunderVVV/HaWoR/commit/66c7d4108d58a716deccd192cb7645170cdc7bd7) · [Model downloads](https://github.com/ThunderVVV/HaWoR) |

@@ -1,0 +1,23 @@
+{
+  "sequence_id": "stereo_example",
+  "left": "left.mp4",
+  "right": "right.mp4",
+  "camera": {
+    "primary": {
+      "width": 640,
+      "height": 480,
+      "distortion_model": "pinhole",
+      "K": [360, 0, 320, 0, 360, 240, 0, 0, 1],
+      "D": [],
+      "T_b_c": [0, 0, 0, 0, 0, 0, 1]
+    },
+    "secondary": {
+      "width": 640,
+      "height": 480,
+      "distortion_model": "pinhole",
+      "K": [360, 0, 320, 0, 360, 240, 0, 0, 1],
+      "D": [],
+      "T_b_c": [0.08, 0, 0, 0, 0, 0, 1]
+    }
+  }
+}

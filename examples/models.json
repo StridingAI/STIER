@@ -1,0 +1,19 @@
+{
+  "frontend": {
+    "sam_checkpoint": "../models/sam3.pt",
+    "qwen_model": "../models/Qwen3.5-9B",
+    "qwen_adapter": "../models/stier-qwen-adapter",
+    "tam_root": "../third_party/EfficientTAM",
+    "tam_checkpoint": "../models/efficienttam_s.pt"
+  },
+  "backend": {
+    "wilor_root": "../third_party/WiLoR",
+    "wilor_checkpoint": "../models/wilor_final.ckpt",
+    "wilor_config": "../models/wilor_model_config.yaml",
+    "hawor_root": "../third_party/HaWoR",
+    "hawor_checkpoint": "../models/hawor.ckpt",
+    "hawor_infiller": "../models/infiller.pt",
+    "hawor_config": "../models/hawor_model_config.yaml",
+    "mano_root": "../models/mano"
+  }
+}

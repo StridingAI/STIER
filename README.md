@@ -27,9 +27,7 @@
   </a>
 </p>
 
-<div align="center">
-  <video src="https://github.com/user-attachments/assets/4b427789-2052-4491-a6cb-0a4ffa310e90" width="100%" controls></video>
-</div>
+https://github.com/user-attachments/assets/b092a751-f295-4ccc-9269-60d7d03d743f
 
 ## Method
 
